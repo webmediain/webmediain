@@ -1,16 +1,16 @@
-## Hi there 👋
+# WebMedia Infotech
 
-<!--
-**webmediain/webmediain** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+> Building Digital Experiences.
 
-Here are some ideas to get you started:
+[WebMedia Infotech](https://webmediainfotech.com/) is a digital technology company focused on website design, web development, and custom digital solutions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+We help businesses turn ideas into functional, modern, and scalable digital experiences.
+
+**Our Expertise**
+- Website Design & Development
+- Custom Web Applications
+- CMS & E-commerce Solutions
+- SEO & Digital Optimization
+- Website Maintenance & Hosting
+
+**Website:** https://webmediainfotech.com/
